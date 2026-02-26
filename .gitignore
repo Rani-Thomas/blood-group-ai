@@ -1,0 +1,7 @@
+Model.pth
+dataset_blood_group/
+.ipynb_checkpoints/
+Training_Code.ipynb
+Test Images/
+Model/
+users.db
