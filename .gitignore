@@ -4,4 +4,4 @@ dataset_blood_group/
 Training_Code.ipynb
 Test Images/
 Model/
-users.db
+users.dbModel.pth

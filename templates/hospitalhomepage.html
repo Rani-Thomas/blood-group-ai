@@ -42,7 +42,7 @@
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
+     <a href="{{ url_for('home') }}" class="logo d-flex align-items-center me-auto">
         <img src="../static/img/logo.png" alt="">
         <h1 class="sitename">Bloodgroup Detector</h1>
       </a>
@@ -57,7 +57,7 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted" href="index.html#about">Get Started</a>
+      <a class="btn-getstarted" href="{{ url_for('predict_blood_group') }}">Get Started</a>
 
     </div>
   </header>
@@ -75,8 +75,8 @@
           <h1 data-aos="fade-up">Welcome to <span>Bloodgroup Detector</span></h1>
           <p data-aos="fade-up" data-aos-delay="100">New way of Detecting Blood Group with Fingerprint<br></p>
           <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
-            <a href="#about" class="btn-get-started">Get Started</a>
-            <a href="https://www.youtube.com/watch?v=LXb3EKWsInQ" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+            <a href="{{ url_for('predict_blood_group') }}" class="btn-get-started">Get Started</a>
+            <a href="https://youtu.be/fJRcrJLxyqs?si=kxFWNVFW-m5PkFuY" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
           </div>
           <img src="../static/img/11.webp" class="img-fluid hero-img" alt="" data-aos="zoom-out" data-aos-delay="300">
         </div>
@@ -95,8 +95,8 @@
             <div class="service-item d-flex">
               <div class="icon flex-shrink-0"><i class="bi bi-briefcase"></i></div>
               <div>
-                <h4 class="title"><a href="#" class="stretched-link">Lorem Ipsum</a></h4>
-                <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+               <h4 class="title"><a href="#" class="stretched-link">Fingerprint-Based Detection</a></h4>
+<p class="description">Our system uses advanced image processing and deep learning techniques to detect blood groups accurately from fingerprint patterns.</p>
               </div>
             </div>
           </div>
@@ -106,8 +106,9 @@
             <div class="service-item d-flex">
               <div class="icon flex-shrink-0"><i class="bi bi-card-checklist"></i></div>
               <div>
-                <h4 class="title"><a href="#" class="stretched-link">Dolor Sitema</a></h4>
-                <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip exa</p>
+               
+                <h4 class="title"><a href="#" class="stretched-link">AI-Powered Analysis</a></h4>
+<p class="description">We utilize a trained Convolutional Neural Network (CNN) model to analyze fingerprint images and predict the correct blood group efficiently.</p>
               </div>
             </div>
           </div><!-- End Service Item -->
@@ -116,8 +117,8 @@
             <div class="service-item d-flex">
               <div class="icon flex-shrink-0"><i class="bi bi-bar-chart"></i></div>
               <div>
-                <h4 class="title"><a href="#" class="stretched-link">Sed ut perspiciatis</a></h4>
-                <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum</p>
+                               <h4 class="title"><a href="#" class="stretched-link">Fast & Reliable Results</a></h4>
+<p class="description">Get instant and reliable blood group predictions through a secure and user-friendly web platform.</p>
               </div>
             </div>
           </div><!-- End Service Item -->

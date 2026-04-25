@@ -53,8 +53,11 @@ class SimpleCNN(torch.nn.Module):
         return x
 
 # Instantiate the model and load the state dictionary
-model = SimpleCNN()
-model.load_state_dict(torch.load('Model.pth', map_location=torch.device('cpu')))
+model = SimpleCNN() 
+BASE_DIR = os.path.abspath(os.path.dirname(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, 'Model.pth')
+
+model.load_state_dict(torch.load(MODEL_PATH, map_location=torch.device('cpu')))
 model.eval()
 
 # Define the transformation for the input image
@@ -176,4 +179,4 @@ def predict_blood_group():
     return render_template('login2.html')
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=True)
